@@ -1,0 +1,21 @@
+{
+  "chamados": [
+    {
+      "id": "1",
+      "solicitante": "Maria Silva",
+      "setor": "Financeiro",
+      "tipo": "Software",
+      "descricao": "Planilha não abre mais",
+      "prioridade": "Alta"
+    },
+    {
+      "solicitante": "Diogo Ferrante",
+      "setor": "TI",
+      "tipo": "Hardware",
+      "descricao": "teclado parou de funcionar",
+      "prioridade": "Alta",
+      "id": "MmS2uBul3fY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
